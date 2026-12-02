@@ -1,0 +1,19 @@
+/* Approved overlapping sections. Preserve layout, content and control states. */
+body { background:#0c1d2b; }
+body main>section { position:relative; isolation:isolate; }
+body main>section:not(.hero) { background:#163248; color:#f3f0e7; border:0; }
+body main>section:nth-of-type(even):not(.hero) { background:#1c3d54; }
+body main>section:not(:first-child) {
+  border-radius:40px 40px 0 0;
+  margin-top:-26px;
+  padding-top:70px;
+  box-shadow:0 -12px 24px #05121b22;
+}
+body main>section:not(:last-child) { padding-bottom:90px; }
+body .site-footer { position:relative; border-radius:40px 40px 0 0; margin-top:-26px; }
+body.legal-page .legal-main { margin-top:28px; padding:40px 28px 72px; border-radius:32px; background:#163248; }
+@media(max-width:650px) {
+  body main>section:not(:first-child) { border-radius:24px 24px 0 0; padding-top:48px; margin-top:-18px; }
+  body .site-footer { border-radius:24px 24px 0 0; }
+  body.legal-page .legal-main { margin-inline:12px; padding:28px 20px; }
+}

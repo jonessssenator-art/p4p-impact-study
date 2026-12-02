@@ -1,0 +1,93 @@
+/* Investor interactions retain the established Oswald / Manrope visual language. */
+.investor-icon{display:block;width:22px;height:22px;flex:none;vertical-align:middle}
+.investors-page .page-jumps{gap:10px;margin-top:32px}
+.investors-page .page-jumps a{gap:10px;padding:10px 16px;border:1px solid #18326935;border-radius:999px;text-decoration:none;transition:background-color var(--duration-press) ease,color var(--duration-press) ease,transform var(--duration-press) var(--ease-out)}
+.investors-page .page-jumps a .investor-icon{width:19px;height:19px}
+.investors-page .investor-options>button{display:flex;align-items:center;gap:10px}
+.investors-page .investor-options .investor-icon{width:18px;height:20px}
+.investors-page .investor-plan>button>span{display:inline-flex;align-items:center;gap:10px;background:#f3f0e7;transition:background-color 160ms ease,color 160ms ease,transform 160ms var(--ease-out)}
+.investors-page .investor-plan img{transition:transform var(--duration-state) var(--ease-out)}
+.investors-page #infrastructure h3{display:flex;align-items:flex-start;gap:16px}
+.investors-page #infrastructure h3 .investor-icon{width:28px;height:28px;margin-top:5px}
+.investors-page .investor-actions span{margin:0}
+.investors-page .investor-actions .investor-icon{width:20px;height:20px}
+.investors-page .comparison tbody tr{transition:background-color var(--duration-press) ease}
+.investors-page .reader-launch{margin-top:32px;background:#183269;color:#f3f0e7;border-color:#183269}
+.document-pages .document-preview{position:relative;display:block;overflow:hidden;background:#fff;border-radius:12px;cursor:zoom-in}
+.document-preview>img{transition:transform var(--duration-state) var(--ease-out)}
+.document-preview-action{position:absolute;right:24px;bottom:24px;display:flex;align-items:center;gap:10px;padding:12px 20px;background:#183269;color:#f3f0e7;border-radius:999px;font-size:13px;box-shadow:0 8px 24px #18326924;opacity:0;transform:translateY(8px);transition:opacity var(--duration-press) ease,transform var(--duration-state) var(--ease-out);pointer-events:none}
+.document-preview:focus-visible .document-preview-action{opacity:1;transform:none}
+.document-contents a{border-radius:6px;transition:color var(--duration-press) ease,background-color var(--duration-press) ease}
+.pdf-reader{width:min(1280px,calc(100vw - 48px));height:min(940px,calc(100dvh - 48px));max-width:none;max-height:none;margin:auto;padding:0;border:1px solid #ffffff36;border-radius:16px;background:#102638;color:#f3f0e7;overflow:hidden;opacity:0;transform:scale(.97);transition:opacity 220ms var(--ease-out),transform 220ms var(--ease-out),display 220ms allow-discrete,overlay 220ms allow-discrete}
+.pdf-reader[open]{display:flex;flex-direction:column;opacity:1;transform:scale(1)}
+.pdf-reader::backdrop{background:#050b11e8;opacity:0;transition:opacity 220ms var(--ease-out),display 220ms allow-discrete,overlay 220ms allow-discrete}
+.pdf-reader[open]::backdrop{opacity:1}
+@starting-style{.pdf-reader[open]{opacity:0;transform:scale(.97)}.pdf-reader[open]::backdrop{opacity:0}}
+.reader-header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 24px 16px;flex:none}
+.reader-header h2{font-size:26px;line-height:1.2;margin:0 0 8px}
+.reader-header p{font-size:13px;color:#c8d0d4;line-height:1.5;min-height:20px}
+.reader-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 24px 16px;flex:none}
+.reader-paging,.reader-tools{display:flex;align-items:center;gap:8px}
+.reader-button,.reader-select-label select{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;border:1px solid #f3f0e750;border-radius:999px;background:transparent;color:#f3f0e7;font:500 13px/1.4 Manrope,sans-serif;cursor:pointer;text-decoration:none;transition:transform var(--duration-press) var(--ease-out),background-color var(--duration-press) ease,color var(--duration-press) ease,border-color var(--duration-press) ease}
+.reader-select-label select{border-radius:8px;padding:10px 8px;background:#172a38;color-scheme:dark;font-variant-numeric:tabular-nums}
+.reader-button .investor-icon{width:19px;height:19px}
+.reader-button:disabled{opacity:.35;cursor:default}
+.reader-button[aria-pressed=true]{background:#f3f0e7;color:#183269}
+.reader-viewport{position:relative;min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;background:#263743;scrollbar-color:#a6b3bc #263743;padding:16px;display:flex;align-items:flex-start}
+.reader-viewport>img{display:block;flex:none;width:100%;height:100%;object-fit:contain;object-position:center;max-width:none;margin:auto;border-radius:4px}
+.reader-viewport.is-zoomed{display:block}
+.reader-viewport.is-zoomed>img{width:max(160%,1200px);height:auto;max-width:none;margin:0;object-fit:initial}
+.reader-viewport[aria-busy=true]>img{opacity:.55}
+.reader-error{position:sticky;left:0;align-self:center;min-width:100%;padding:24px;font-size:15px;text-align:center}
+.reader-error a{display:block;margin-top:16px;text-decoration:underline;text-underline-offset:4px}
+.reader-error[hidden]{display:none}
+.reader-thumbnails{display:flex;justify-content:center;gap:8px;overflow-x:auto;flex:none;padding:12px 24px;scrollbar-color:#a6b3bc #102638}
+.reader-thumbnails button{position:relative;flex:0 0 76px;height:52px;padding:3px;border:1px solid transparent;border-radius:6px;opacity:.55;transition:opacity var(--duration-press) ease,border-color var(--duration-press) ease,transform var(--duration-press) var(--ease-out)}
+.reader-thumbnails button[aria-pressed=true]{opacity:1;border-color:#f3f0e7}
+.reader-thumbnails img{width:100%;height:100%;object-fit:contain;border-radius:3px;background:white}
+.reader-thumbnails span{position:absolute;right:3px;bottom:3px;padding:1px 5px;background:#102638;color:#f3f0e7;font-size:10px;border-radius:3px}
+.investors-page .pdf-reader :focus-visible{outline:2px solid #deeb7c;outline-offset:3px}
+.pdf-reader .reader-viewport:focus-visible{outline-offset:-4px}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+html[data-input=keyboard] .pdf-reader,html[data-input=keyboard] .pdf-reader::backdrop,html[data-input=keyboard] .document-preview-action{transition:none}
+@media(hover:hover) and (pointer:fine){
+.investors-page .page-jumps a:hover{background:#183269;color:#f3f0e7;transform:translateY(-2px)}
+.investors-page .investor-plan>button:hover img{transform:scale(1.015)}
+.investors-page .investor-plan>button:hover>span{background:#183269;color:#f3f0e7;transform:translateY(-2px)}
+.investors-page .investor-actions a:hover{transform:translateY(-2px)}
+.investors-page .comparison tbody tr:hover{background:#dbe1e9}
+.document-preview:hover>img{transform:scale(1.012)}
+.document-preview:hover .document-preview-action{opacity:1;transform:none}
+.investors-page .reader-launch:hover{background:#1448a3;color:#fff;border-color:#1448a3;transform:translateY(-2px)}
+.reader-button:hover:not(:disabled){background:#f3f0e7;color:#183269;border-color:#f3f0e7}
+.reader-thumbnails button:hover{opacity:1;transform:translateY(-2px)}
+}
+.reader-button:active:not(:disabled),.reader-thumbnails button:active,.investors-page .page-jumps a:active{transform:scale(.97)}
+@media(max-width:650px){
+.investors-page .page-jumps{gap:8px}.investors-page .page-jumps a{font-size:12px;padding:10px 12px;gap:8px}.investors-page .page-jumps .investor-icon{width:17px;height:17px}
+.investors-page .investor-options>button{gap:7px}.investors-page #infrastructure h3{gap:12px}.investors-page #infrastructure h3 .investor-icon{width:24px;height:24px}
+.document-preview-action{display:none}.document-pages .document-preview{border-radius:6px}.investors-page .reader-launch{width:100%;margin-top:24px}
+.pdf-reader{width:100%;height:100dvh;border:0;border-radius:0}
+.reader-header{padding:16px;gap:12px;align-items:flex-start}.reader-header h2{font-size:23px}.reader-header p{font-size:12px;max-width:25ch;min-height:36px}
+.reader-close{padding:10px}.reader-close span{display:none}.reader-close{min-width:44px}
+.reader-toolbar{flex-wrap:wrap;padding:0 16px 12px;gap:10px}.reader-paging{width:100%;justify-content:space-between;gap:6px}.reader-paging .reader-button{padding:10px 12px;font-size:12px}.reader-tools{width:100%;justify-content:space-between}.reader-tools .reader-button{padding-inline:14px}
+.reader-viewport{padding:8px}.reader-thumbnails{justify-content:flex-start;padding:12px 16px;padding-bottom:max(12px,env(safe-area-inset-bottom));gap:8px}.reader-thumbnails button{flex-basis:64px;height:48px}
+}
+@media(prefers-reduced-motion:reduce){.pdf-reader,.pdf-reader::backdrop,.document-preview>img,.document-preview-action,.reader-button,.reader-thumbnails button,.investors-page .page-jumps a,.investors-page .investor-plan img,.investors-page .investor-plan>button>span,.investors-page .investor-actions a,.investors-page .reader-launch{transition:none!important;transform:none!important}}
+
+.reader-viewport>img[hidden]{display:none}
+
+/* Investor page: consistently soft media, panels and controls. */
+.investors-page{--investor-radius:24px;--investor-radius-small:16px}
+.investors-page :is(.investor-panel>figure>img,.investor-plan>button,.investor-document,.comparison-scroll,.document-preview,.image-dialog,.pdf-reader){border-radius:var(--investor-radius)}
+.investors-page :is(.investor-plan>button,.document-preview,.image-dialog,.pdf-reader){overflow:hidden}
+.investors-page :is(.investor-plan img,.image-dialog>img,.reader-viewport>img){border-radius:var(--investor-radius-small)}
+.investors-page :is(.reader-select-label select,.reader-thumbnails button,.reader-thumbnails img,.gallery-thumbs button,.gallery-thumbs img,.document-contents a){border-radius:12px}
+.investors-page :is(.ui-button,.reader-button,.investor-options,.investor-options>button,.page-jumps a,.investor-plan>button>span,.menu){border-radius:999px}
+@media(max-width:650px){
+ .investors-page{--investor-radius:20px;--investor-radius-small:14px}
+ .investors-page .pdf-reader{width:calc(100vw - 16px);height:calc(100dvh - 16px);border-radius:20px}
+ .investors-page .header nav{border-radius:0 0 20px 20px}
+}
+.investors-page .reader-viewport>img{width:auto;height:auto;max-width:100%;max-height:100%}
+.investors-page .reader-viewport.is-zoomed>img{width:max(160%,1200px);height:auto;max-width:none;max-height:none}

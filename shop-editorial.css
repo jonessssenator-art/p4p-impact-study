@@ -1,0 +1,81 @@
+/* Isolated equipment editorial layer. Original product media and controls remain intact. */
+body.equipment-page{--shop-navy:#142b4c;--shop-paper:#dfd8c6;--shop-red:#d4352c;background:#101820}
+body.equipment-page .page-intro{padding:150px 5vw 42px;max-width:none;display:block}
+body.equipment-page .page-intro h1{font-size:clamp(64px,8vw,126px);line-height:1.02;letter-spacing:-.035em;max-width:none;margin:24px 0}
+body.equipment-page .page-intro h1 br{display:none}
+body.equipment-page .page-intro>p{max-width:650px;font-size:16px;line-height:1.7;margin:0}
+body.equipment-page .page-jumps{margin-top:28px}
+body.equipment-page .equipment{padding:0 5vw 80px;background:transparent;border-radius:0}
+body.equipment-page .racket-showcase{display:block;position:relative;height:780px;min-height:0;aspect-ratio:auto;margin:0;overflow:hidden;border:0;border-radius:0;background:#fdfefe;color:var(--shop-navy);opacity:1;transform:none}
+body.equipment-page .racket-showcase .racket-intro{display:contents}
+body.equipment-page .racket-showcase .racket-intro h3{position:absolute;z-index:2;top:44px;left:48px;right:48px;margin:0;font-size:clamp(42px,5.3vw,80px);line-height:1.08;letter-spacing:-.025em}
+body.equipment-page .racket-showcase .racket-intro>p{position:absolute;z-index:2;left:50px;top:128px;font-size:14px;margin:0}
+body.equipment-page .racket-showcase>img{position:absolute;inset:150px 5% 100px;width:90%;height:520px;object-fit:contain;object-position:center;margin:0;transform:none!important}
+body.equipment-page .racket-showcase .product-options{position:absolute;z-index:3;left:48px;bottom:40px;display:flex;gap:8px;margin:0}
+body.equipment-page .racket-showcase .view-option{border-radius:2px;min-height:48px;padding:12px 22px;border:1px solid #142b4c55;background:transparent;color:var(--shop-navy);font-size:14px}
+body.equipment-page .racket-showcase .view-option[aria-pressed=true]{background:var(--shop-navy);color:#fff;border-color:var(--shop-navy)}
+body.equipment-page .racket-showcase .racket-contact{position:absolute;z-index:3;right:48px;bottom:40px;margin:0;min-height:48px;padding:12px 24px;border-radius:2px;background:var(--shop-red);color:#fff;border-color:var(--shop-red);box-shadow:none}
+body.equipment-page .racket-showcase .detail-point{left:47%;top:44%;z-index:4;min-height:44px}
+body.equipment-page .racket-showcase .detail-point[hidden]{display:none}
+body.equipment-page .racket-showcase .detail-point>span:first-child{background:var(--shop-navy);box-shadow:0 4px 12px #142b4c22}
+body.equipment-page .racket-showcase .detail-note{left:51%;right:auto;top:48%;bottom:auto;width:min(300px,40%);border-radius:2px;background:var(--shop-navy);color:var(--shop-paper);z-index:5}
+body.equipment-page .equipment-purchase-note{margin:22px 0 68px;max-width:740px;font-size:13px;line-height:1.7;color:var(--shop-paper)}
+body.equipment-page .equipment .kit-showcase{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 720px auto auto;gap:0;margin:0;min-height:0;border:0;border-radius:0;background:var(--shop-navy);overflow:hidden}
+body.equipment-page .kit-showcase figcaption{grid-column:1/-1;grid-row:1;padding:44px 48px 0;display:flex;flex-direction:row;justify-content:space-between;align-items:flex-end;gap:24px}
+body.equipment-page .equipment .kit-showcase h3{font-size:clamp(42px,5.3vw,80px);line-height:1.08;letter-spacing:-.025em;margin:0 0 20px}
+body.equipment-page .kit-showcase h3 br{display:none}
+body.equipment-page .kit-showcase .kit-description{font-size:14px;max-width:none;margin:0 0 8px}
+body.equipment-page .kit-showcase #kit-caption{font-size:13px}
+body.equipment-page .kit-showcase .swatches{gap:14px;padding:4px;margin:0 0 8px;flex-shrink:0}
+body.equipment-page .kit-showcase .kit-color{width:44px;height:44px;min-height:44px;border:2px solid transparent;outline:1px solid #dfd8c666;outline-offset:4px;border-radius:50%}
+body.equipment-page .kit-showcase .kit-color[aria-pressed=true]{border-color:var(--shop-navy);outline:2px solid var(--shop-paper)}
+body.equipment-page .equipment .kit-showcase .product-window{grid-column:1/-1;grid-row:2;height:720px;max-height:none;border-radius:0;background:transparent;overflow:hidden}
+body.equipment-page .kit-showcase .kit-media{height:calc(100% - 80px);width:100%;padding:20px 7% 0}
+body.equipment-page .equipment .kit-showcase .kit-media img{height:100%;width:100%;max-height:none;object-fit:contain;transform:none;transition:opacity 180ms ease}
+body.equipment-page .kit-showcase .kit-view-options{bottom:14px;gap:8px}
+body.equipment-page .kit-showcase .kit-view-option{border-radius:2px;background:transparent;min-height:48px}
+body.equipment-page .kit-showcase .kit-view-option[aria-pressed=true]{background:var(--shop-paper);color:var(--shop-navy)}
+body.equipment-page .kit-showcase .visitor-actions{grid-column:1/-1;grid-row:3;padding:24px 48px 0;display:flex;justify-content:center}
+body.equipment-page .kit-showcase .visitor-actions .ui-button{min-height:48px;background:var(--shop-paper);color:var(--shop-navy);border-color:var(--shop-paper);border-radius:2px}
+body.equipment-page .kit-showcase .visitor-contact{grid-column:1/-1;grid-row:4;padding:16px 24px 36px;text-align:center;font-size:12px}
+body.equipment-page #equipment-questions{padding-top:36px;padding-bottom:88px}
+body.equipment-page .shop-contact{margin:0 5vw 80px;border-radius:0;border:0;min-height:320px;background:var(--shop-navy)}
+body.equipment-page .shop-contact::before,body.equipment-page .shop-contact::after{display:none}
+body.equipment-page .shop-contact .ui-button{border-radius:2px}
+body.equipment-page .equipment :is(a,button):focus-visible{outline:2px solid currentColor;outline-offset:6px}
+@media(hover:hover){body.equipment-page .racket-showcase .racket-contact:hover{background:#b32c24;border-color:#b32c24}body.equipment-page .kit-showcase .visitor-actions .ui-button:hover{background:#fff;color:var(--shop-navy)}}
+@media(max-width:760px){
+ body.equipment-page .page-intro{padding:126px 22px 34px}
+ body.equipment-page .page-intro h1{font-size:clamp(49px,11.8vw,82px);line-height:1.06;margin:20px 0}
+ body.equipment-page .page-intro h1 br{display:block}
+ body.equipment-page .page-intro>p{font-size:14px}
+ body.equipment-page .equipment{padding:0 16px 44px}
+ body.equipment-page .racket-showcase{height:730px;padding:0}
+ body.equipment-page .racket-showcase .racket-intro h3{position:relative;top:auto;left:auto;right:auto;padding:28px 24px 0;font-size:clamp(34px,8.4vw,52px)}
+ body.equipment-page .racket-showcase .racket-intro>p{position:relative;top:auto;left:auto;margin:12px 24px 0;font-size:12px}
+ body.equipment-page .racket-showcase>img{inset:160px 2% auto;width:96%;height:370px;margin:0}
+ body.equipment-page .racket-showcase .product-options{left:24px;right:24px;bottom:110px;justify-content:center;gap:8px}
+ body.equipment-page .racket-showcase .view-option{padding:11px 16px;font-size:13px}
+ body.equipment-page .racket-showcase .racket-contact{left:24px;right:24px;bottom:36px;padding:12px;font-size:13px}
+ body.equipment-page .racket-showcase .detail-point{left:auto;right:18px;top:42%;bottom:auto}
+ body.equipment-page .racket-showcase .detail-point .point-label{display:none}
+ body.equipment-page .racket-showcase .detail-note{left:18px;right:18px;top:calc(42% + 56px);width:auto;max-width:none;box-sizing:border-box}
+ body.equipment-page .equipment-purchase-note{margin:18px 8px 40px;font-size:12px}
+ body.equipment-page .equipment .kit-showcase{display:grid;grid-template-columns:1fr;grid-template-rows:auto 480px auto auto}
+ body.equipment-page .kit-showcase figcaption{padding:28px 24px 0;align-items:flex-start;flex-direction:column;gap:22px}
+ body.equipment-page .equipment .kit-showcase h3{font-size:clamp(34px,8.4vw,52px);line-height:1.1;margin-bottom:18px}
+ body.equipment-page .kit-showcase h3 br{display:block}
+ body.equipment-page .kit-showcase .kit-description{font-size:13px}
+ body.equipment-page .equipment .kit-showcase .product-window{height:480px}
+ body.equipment-page .kit-showcase .kit-media{padding:12px 0 0}
+ body.equipment-page .kit-showcase .kit-view-option{padding:11px 16px;font-size:13px}
+ body.equipment-page .kit-showcase .visitor-actions{padding:18px 24px 0}
+ body.equipment-page .kit-showcase .visitor-actions .ui-button{width:100%;font-size:13px}
+ body.equipment-page .kit-showcase .visitor-contact{padding:16px 20px 30px;font-size:11px}
+ body.equipment-page #equipment-questions{padding-top:24px;padding-bottom:48px}
+ body.equipment-page .shop-contact{margin:0 16px 48px;padding:40px 24px;min-height:0}
+}
+@media(prefers-reduced-motion:reduce){body.equipment-page .equipment :is(img,button){transition:none;animation:none}}
+
+body.equipment-page .racket-showcase::before,body.equipment-page .racket-showcase::after{display:none}
+body.equipment-page .equipment .product-options button{box-shadow:none}

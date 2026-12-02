@@ -1,0 +1,138 @@
+/* POUND4PADEL: real club photography, product originals, a complete site. */
+:root{--presence-ink:#102638;--presence-paper:#dfd8c6;--presence-red:#d4352c}
+body.site-experience{background:var(--presence-ink);color:#f3f0e7}
+body.site-experience main>section:not(:first-child){border-radius:28px 28px 0 0;box-shadow:none}
+.site-experience .ui-button{box-shadow:none;background:transparent;border:1px solid #dfd8c66b;color:#f3f0e7;backdrop-filter:none}
+.site-experience .header-cta,.site-experience .ui-button-primary{background:#dfd8c6;color:#102638;border-color:#dfd8c6}
+.site-experience .header{box-shadow:none}
+.home-page .hero{overflow:hidden}
+.home-page .hero h1 .hero-right{color:#dfd8c6}
+.home-page .hero h1 span{text-shadow:0 2px 12px #10263844}
+.home-page .hero-photo{transition:none;transform-origin:50% 48%}
+.home-page .game-dock{background:#102638b8;box-shadow:none;border:1px solid #dfd8c65c}
+.home-page .game-dock a{background:none;border:0;box-shadow:none}
+.home-page .game-dock a:first-child{background:#dfd8c6;color:#102638}
+/* Practical information belongs beside the actual space it describes. */
+body.site-experience.home-page #first-game{display:grid;grid-template-columns:1fr 1.05fr;gap:36px 7%;padding:clamp(40px,6vw,88px) var(--page-gutter) 86px;background:#dfd8c6;color:#102638;overflow:hidden}
+.first-game-photo{grid-column:1;grid-row:1/3;width:100%;height:100%;min-height:520px;object-fit:cover;object-position:40% center;border-radius:4px}
+#first-game>div{grid-column:2}
+#first-game h2{font-size:clamp(42px,5vw,76px);line-height:1.04;max-width:10ch;margin-bottom:20px}
+#first-game p,#first-game dd{color:#334956}
+#first-game .visitor-facts>div+div{border-color:#10263830;margin-top:18px;padding-top:18px}
+#first-game .visitor-facts dt{font-size:17px}
+#first-game .visitor-facts dd{font-size:15px}
+#first-game .ui-button{background:#102638;border-color:#102638;color:#f3f0e7}
+/* A photographic sequence, with every photograph available in the gallery. */
+body.site-experience.home-page .home-club{padding-top:88px;padding-bottom:110px;overflow:hidden;background:#102638}
+.home-club .section-heading{align-items:end;gap:8%;margin-bottom:44px}
+.home-club .section-heading h2{font-size:clamp(48px,6.7vw,96px);line-height:1.04;letter-spacing:-.025em}
+.home-club .teaser-copy{max-width:360px}
+.home-club .club-main-photo{border-radius:4px;transform:none;clip-path:none}
+.home-club .club-main-photo img{aspect-ratio:1.85;object-position:50% 50%;transition:none}
+.club-editorial-gallery{display:grid;grid-template-columns:1fr 1.35fr;align-items:start;gap:5%;margin:44px 0 0}
+.club-editorial-gallery button{display:block;position:relative;width:100%;text-align:left;padding:0;background:transparent;border:0;color:inherit;cursor:zoom-in;overflow:hidden}
+.club-editorial-gallery button:last-child{margin-top:100px}
+.club-editorial-gallery img{display:block;width:100%;height:420px;object-fit:cover;border-radius:3px}
+.club-editorial-gallery button:first-child img{object-position:55% 50%}
+.club-editorial-gallery span{display:block;padding-top:16px;font-size:15px}
+/* Women's day uses the same brand, with a lighter photographic chapter. */
+body.site-experience.home-page .home-women{display:block;background:#dfd8c6;color:#102638;padding-top:70px;padding-bottom:90px;overflow:hidden}
+.home-women .section-heading{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:8%;margin-bottom:40px}
+.home-women .section-heading h2{font-size:clamp(58px,8.2vw,118px);line-height:1.02}
+.home-women .teaser-copy{margin:0;max-width:360px}
+.home-women .ui-button{color:#102638;border-color:#10263866}
+.home-women .teaser-photo{border-radius:4px}
+.home-women .teaser-photo img{aspect-ratio:2.1;object-position:center 44%;transition:none}
+/* The actual racket and kit stay undistorted and fully visible. */
+body.site-experience.home-page .home-equipment{background:#102638;padding-block:88px 110px}
+.home-equipment .section-heading{margin-bottom:48px;align-items:end}
+.home-equipment .section-heading h2{font-size:clamp(50px,7vw,100px);line-height:1.04}
+.home-products{grid-template-columns:1.15fr 1fr;gap:24px}
+.home-products>a{height:640px;border-radius:4px;background:#183549}
+.home-products>a:first-child{background:#e9e7df}
+.home-products img{padding:30px 20px 72px;transition:none;object-fit:contain}
+.home-products span{left:30px;bottom:25px;font-size:20px}
+/* Architecture is shown at a scale where the project can be understood. */
+body.site-experience.home-page .home-investors{display:flex;flex-direction:column;background:#dfd8c6;color:#102638;padding-top:76px;padding-bottom:90px;gap:40px}
+.home-investors .section-heading{display:grid;width:100%;grid-template-columns:1.2fr 1fr;gap:8%;align-items:end}
+.home-investors .section-heading h2{font-size:clamp(46px,6.4vw,92px);line-height:1.06}
+.home-investors .teaser-copy{margin:0;max-width:370px}
+.home-investors .ui-button{background:#102638;color:#f3f0e7;border-color:#102638}
+.home-investors .investor-teaser-image{width:100%;border-radius:4px;background:#eeeae1}
+.home-investors .investor-teaser-image img{width:100%;height:620px;object-fit:contain;transition:none}
+.site-experience .site-footer{border-radius:28px 28px 0 0;padding-top:80px}
+.site-experience .footer-invite{background:transparent;border:0;box-shadow:none;backdrop-filter:none;border-radius:0;padding:0 0 36px;max-width:none}
+.site-experience .footer-invite h2{font-size:clamp(44px,5.2vw,76px);line-height:1.1}
+.site-experience .footer-invite .ui-button{background:#dfd8c6;color:#102638;border-color:#dfd8c6}
+/* Interior pages retain their full information and working controls. */
+.women-page .page-intro h1{font-size:clamp(56px,8vw,116px);line-height:1.04}
+.women-page .women-lead{margin-inline:var(--page-gutter);overflow:hidden;border-radius:4px}
+.women-page .women-lead img{border-radius:4px;transition:none}
+.women-page .reading-rows article+article{border-color:#dfd8c633}
+.site-experience .packing dl{gap:36px}
+.site-experience .page-jumps a{border-radius:4px}
+.site-experience .questions details[open] summary{color:#dfd8c6}
+.site-experience .questions details[open] summary>span{border-color:#dfd8c6}
+@media(hover:hover) and (pointer:fine){
+.site-experience .ui-button:hover{background:#dfd8c6;color:#102638;transform:none}
+#first-game .ui-button:hover,.home-investors .ui-button:hover{background:#193b52;color:#fff}
+.home-page .home-products>a:hover img,.home-page .teaser-photo:hover img,.home-page .investor-teaser-image:hover img{transform:none}
+.club-editorial-gallery button:hover span{text-decoration:underline;text-underline-offset:5px}
+}
+@media(max-width:950px){
+body.site-experience.home-page #first-game{gap:32px;grid-template-columns:1fr 1fr}
+.first-game-photo{min-height:560px}
+.home-products>a{height:500px}
+.club-editorial-gallery img{height:330px}
+.home-investors .investor-teaser-image img{height:460px}
+}
+@media(max-width:650px){
+body.site-experience main>section:not(:first-child),.site-experience .site-footer{border-radius:20px 20px 0 0}
+body.site-experience.home-page #first-game{display:flex;flex-direction:column;padding:40px 20px 60px;gap:26px}
+#first-game>div:first-of-type{order:0}
+.first-game-photo{order:1;min-height:0;height:280px;object-position:center 60%}
+#first-game>div:last-child{order:2}
+#first-game h2{font-size:46px;max-width:none;margin-bottom:18px}
+#first-game .visitor-facts dt{font-size:17px}
+body.site-experience.home-page .home-club{padding:48px 20px 64px}
+.home-club .section-heading{display:block;margin-bottom:28px}
+.home-club .section-heading h2{font-size:48px;line-height:1.08}
+.home-club .teaser-copy{margin-top:24px}
+.home-club .club-main-photo img{aspect-ratio:1.3;object-fit:cover}
+.club-editorial-gallery{grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.club-editorial-gallery button:last-child{margin-top:50px}
+.club-editorial-gallery img{height:230px;object-position:50% center}
+.club-editorial-gallery span{font-size:12px;line-height:1.5;padding-top:10px}
+body.site-experience.home-page .home-women{padding:44px 20px 62px}
+.home-women .section-heading{display:block;margin-bottom:28px}
+.home-women .section-heading h2{font-size:64px}
+.home-women .teaser-copy{margin-top:24px}
+.home-women .teaser-photo img{aspect-ratio:1.25;object-position:center}
+body.site-experience.home-page .home-equipment{padding:48px 20px 64px}
+.home-equipment .section-heading{display:block;margin-bottom:30px}
+.home-equipment .section-heading h2{font-size:50px}
+.home-products{grid-template-columns:1fr;gap:18px}
+.home-products>a{height:410px}
+.home-products img{padding:24px 18px 58px}
+.home-products span{font-size:18px;left:22px;bottom:20px}
+body.site-experience.home-page .home-investors{padding:46px 20px 64px;gap:28px}
+.home-investors .section-heading{display:block}
+.home-investors .section-heading h2{font-size:43px;overflow-wrap:anywhere}
+.home-investors .teaser-copy{margin-top:24px}
+.home-investors .investor-teaser-image img{height:300px}
+.site-experience .site-footer{padding-top:50px}
+.site-experience .footer-invite{gap:24px;align-items:start}
+.site-experience .footer-invite h2{font-size:44px}
+.site-experience .packing dl{gap:28px 20px}
+.women-page .page-intro h1{font-size:58px}
+}
+@media(prefers-reduced-motion:reduce){.home-page .hero-photo,.club-main-photo,.club-editorial-gallery img,.women-lead img,.home-women .teaser-photo img{transform:none!important;clip-path:none!important;transition:none!important}}
+
+@media(min-width:651px){body.site-experience.home-page .home-club>.section-heading{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);column-gap:6%;align-items:end}body.site-experience.home-page .home-club>.section-heading h2{font-size:clamp(48px,5.3vw,76px);max-width:none}body.site-experience.home-page .home-women .section-heading,body.site-experience.home-page .home-investors .section-heading{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:6%;align-items:end;margin-bottom:36px}body.site-experience.home-page .home-products{grid-template-columns:1.15fr 1fr;gap:24px}}
+/* Keep navigation legible over every photographic chapter. */
+body.site-experience .header{background:#102638f5;backdrop-filter:blur(18px)}
+body.site-experience .header-scroll-progress{display:none}
+body.site-experience{--ball-accent:#dfd8c6}
+.home-page .club-main-photo{display:block;width:100%;padding:0;border:0;cursor:zoom-in;background:transparent}
+html[data-chrome=compact] body.site-experience .header{background:#102638;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+html[data-chrome=compact] body.site-experience .footer-invite{background:transparent;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0 0 36px;max-width:none}
