@@ -1,0 +1,11 @@
+/* A consistent 3:2 contact sheet; full photographs remain in the viewer. */
+.club-walk .section-heading{align-items:end}
+.walk-route{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}
+.walk-photo{margin:0;min-width:0}
+.walk-zoom{display:block;width:100%;aspect-ratio:3/2;padding:0;border:0;border-radius:12px;background:#142631;cursor:zoom-in;overflow:hidden}
+.walk-zoom img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 220ms var(--ease-out)}
+.walk-zoom:focus-visible{outline:2px solid #f3f0e7;outline-offset:5px}
+.walk-photo figcaption{margin-top:12px;font-size:14px;line-height:1.5;color:#c8d0d4}
+@media(hover:hover) and (pointer:fine){.walk-zoom:hover img{transform:scale(1.025)}}
+@media(max-width:650px){.walk-route{grid-template-columns:1fr;gap:24px}.walk-zoom{border-radius:10px}.walk-photo figcaption{font-size:13px;margin-top:10px}.club-walk .section-heading h2{font-size:42px}}
+@media(prefers-reduced-motion:reduce){.walk-zoom img{transition:none;transform:none!important}}

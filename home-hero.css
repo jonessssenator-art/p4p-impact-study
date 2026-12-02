@@ -1,0 +1,97 @@
+/* Keep the portrait and the full racket clear of the headline. */
+.home-page .hero h1 span {
+  top: 20%;
+}
+
+@media (min-width: 651px) and (max-width: 950px) {
+  .home-page .hero {
+    height: calc(56.28vw + 140px);
+    aspect-ratio: auto;
+  }
+
+  .home-page .hero-photo {
+    height: 56.28vw;
+    -webkit-mask-image: linear-gradient(#000 92%, transparent);
+    mask-image: linear-gradient(#000 92%, transparent);
+  }
+
+  .home-page .hero h1 span {
+    top: 11.256vw;
+  }
+
+  .home-page .hero-note {
+    bottom: 46px;
+  }
+
+  .home-page .hero .game-dock {
+    bottom: 24px;
+    width: min(448px, 62%);
+  }
+
+  .home-page .hero .game-dock a {
+    flex: 1;
+    padding: 10px 9px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 650px) {
+  .home-page .hero {
+    --portrait-height: min(133.333vw, 570px);
+    height: calc(var(--portrait-height) + 230px);
+    max-height: none;
+  }
+
+  .home-page .hero-photo {
+    height: var(--portrait-height);
+    object-position: 47% center;
+    -webkit-mask-image: linear-gradient(#000 94%, transparent);
+    mask-image: linear-gradient(#000 94%, transparent);
+  }
+
+  .home-page .hero h1 {
+    inset: calc(var(--portrait-height) + 14px) 20px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    font-size: clamp(32px, 9.5vw, 48px);
+    line-height: 1.1;
+  }
+
+  .home-page .hero h1 span {
+    position: static;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  .home-page .hero .game-dock {
+    bottom: 24px;
+  }
+}
+
+/* The daylight portrait uses its original exposure. */
+.home-page .hero-photo { filter: none; }
+.home-page .hero-shade {
+  background: linear-gradient(0deg, #10263855, transparent 28%),
+    linear-gradient(90deg, #10263822, transparent 35%, transparent 70%, #10263811);
+}
+@media (max-width: 650px) {
+  .home-page .hero-shade {
+    background: linear-gradient(0deg, #10263899, transparent 48%);
+  }
+}
+
+/* Approved daylight portrait: navy heading on the bright sky. */
+@media (min-width:651px) {
+  .home-page .hero h1 .hero-left { color:#183269; }
+}
+/* Separate the headline from the fence while keeping the portrait in daylight. */
+@media(min-width:651px){
+ .home-page .hero-shade{background:linear-gradient(0deg,#10263855,transparent 28%),linear-gradient(90deg,rgba(8,25,40,.75) 0%,rgba(8,25,40,.66) 30%,transparent 43%,transparent 64%,rgba(8,25,40,.66) 76%,rgba(8,25,40,.75) 100%)}
+ .home-page .hero h1 .hero-left{color:#f3f0e7}
+ .home-page .hero h1 span{text-shadow:0 2px 5px #08192855}
+}
+/* Uniform 85% photo brightness; text and controls retain their own colors. */
+.home-page .hero-photo { filter:brightness(.85); }
+.home-page .hero-shade { background:none; }

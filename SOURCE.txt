@@ -1,4 +1,3 @@
-POUND4PADEL independent motion concept.
-Authoring source: pound4padel-concept/site checkout, cinematic-lab/.
-This export does not replace the production website.
-See research.json for references and media provenance.
+Full POUND4PADEL site preview. Source: site/ in the canonical project.
+Base commit: bc5983fcfce0e6ca7dfa7b6760ed7b61c1ecb377
+Includes only this visual revision; unrelated uncommitted planner changes excluded.

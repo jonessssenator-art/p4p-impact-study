@@ -1,0 +1,78 @@
+/* Product presentation follows the established racket scene. */
+.kit-showcase {position:relative;display:grid;grid-template-columns:42% 58%;grid-template-rows:1fr auto auto;min-height:580px;margin:32px 0 48px;background:#101a1e;border:1px solid #dfd8c626;border-radius:14px;overflow:hidden;color:#dfd8c6;}
+.equipment .kit-showcase .product-window {grid-column:2;grid-row:1/4;width:100%;height:580px;max-height:none;border-radius:0;background:#101a1e;}
+.equipment .kit-showcase .product-window>button {border-radius:0;background:none;}
+.equipment .kit-showcase .product-window img {object-fit:contain;transform:scale(1.12);}
+.equipment .kit-showcase .product-window>button:hover img {transform:scale(1.12);}
+.kit-showcase figcaption {grid-column:1;grid-row:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;padding:48px 0 20px 48px;}
+.equipment .kit-showcase h3 {font-size:clamp(36px,3.8vw,58px);line-height:1.15;margin:0 0 24px;}
+.kit-showcase .kit-description {font-size:15px;line-height:1.65;max-width:26ch;margin-bottom:24px;}
+.kit-showcase #kit-caption {font-size:14px;color:#dfd8c6;}
+.kit-showcase .visitor-actions {grid-column:1;grid-row:2;padding:0 0 0 48px;margin:0;}
+.kit-showcase .visitor-contact {grid-column:1;grid-row:3;padding:12px 0 40px 48px;margin:0;font-size:12px;}
+.kit-showcase .media-action {bottom:28px;}
+.branches-pending {min-height:65svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:24px;padding-block:80px;}
+.branches-pending p {font-size:18px;color:#dfd8c6;margin:0;}
+.branches-pending h1 {font-size:clamp(48px,8vw,100px);line-height:1.1;margin:0 0 12px;}
+@media(max-width:700px){
+ .kit-showcase {display:flex;flex-direction:column;min-height:0;margin-block:24px 40px;}
+ .kit-showcase figcaption {order:0;padding:28px 24px 0;gap:20px;}
+ .kit-showcase h3 {font-size:36px;margin-bottom:16px;}
+ .kit-showcase .kit-description {margin-bottom:16px;}
+ .equipment .kit-showcase .product-window {order:1;height:440px;}
+ .kit-showcase .visitor-actions {order:2;padding:0 24px;}
+ .kit-showcase .visitor-contact {order:3;padding:12px 24px 28px;}
+ }
+
+/* Keep color swatches true to the fabric even when selected. */
+.kit-showcase .swatches .cream {background:#dfd8c6;color:#183269;}
+.kit-showcase .swatches .blue {background:#204b99;color:#fff;}
+
+/* One racket presentation contains its description, views and contact action. */
+.equipment-page .racket-showcase .racket-intro {position:relative;z-index:2;width:44%;padding:40px 0 40px 48px;}
+.equipment-page .racket-showcase .racket-intro h3 {font-size:clamp(36px,3.8vw,58px);line-height:1.15;margin-bottom:24px;}
+.racket-showcase .product-options {display:flex;flex-wrap:wrap;gap:10px;margin:28px 0;}
+.racket-showcase .view-option {color:#183269;border-color:#18326955;background:transparent;}
+.racket-showcase .view-option[aria-pressed=true] {color:#fff;background:#183269;}
+.racket-showcase .racket-contact {margin-top:12px;}
+@media(max-width:700px){
+ .equipment-page .racket-showcase {height:auto;display:flex;flex-direction:column;padding-bottom:24px;}
+ .equipment-page .racket-showcase .racket-intro {width:100%;padding:28px 24px 0;}
+ .equipment-page .racket-showcase .racket-intro h3 {font-size:36px;margin-bottom:16px;}
+ .equipment-page .racket-showcase>img {position:static;width:100%;height:360px;object-fit:contain;margin-top:24px;}
+ .racket-showcase .product-options {margin:20px 0;}
+ .racket-showcase .detail-point {top:auto;bottom:210px;left:54%;}
+ .racket-showcase .detail-note {top:auto;bottom:70px;}
+}
+.racket-showcase .detail-point[hidden] {display:none;}
+
+.equipment .kit-showcase .product-window {position:relative;overflow:hidden;}
+.kit-showcase .kit-media {height:calc(100% - 76px);width:100%;}
+.equipment .kit-showcase .kit-media img {width:100%;height:100%;object-fit:contain;transform:none;}
+.kit-showcase .kit-view-options {position:absolute;bottom:24px;left:0;right:0;display:flex;justify-content:center;gap:10px;}
+.kit-view-option {min-height:44px;padding:12px 22px;border:1px solid #dfd8c680;border-radius:28px;background:#1b303b;color:#f3f0e7;font:500 14px/1.4 Manrope,sans-serif;cursor:pointer;}
+.kit-view-option[aria-pressed=true] {background:#dfd8c6;color:#101820;border-color:#dfd8c6;}
+.kit-view-option:hover {border-color:#dfd8c6;}
+
+/* A compact closing invitation, using the collection itself as its backdrop. */
+.equipment-page .shop-contact {
+ position:relative;isolation:isolate;display:flex;justify-content:center;align-items:center;
+ margin:24px 3.33% 64px;padding:68px 32px;min-height:340px;overflow:hidden;
+ border:1px solid #dfd8c62e;border-radius:16px;text-align:center;background:#10212b;
+}
+.shop-contact::before {content:"";position:absolute;inset:0;z-index:-2;background:url('assets/kit-blue.jpeg') center 48%/cover no-repeat;opacity:.4;}
+.shop-contact::after {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0d2029c9,#0d2029e8 35%,#0d2029e8 65%,#0d2029c9);}
+.shop-contact-copy {width:100%;max-width:760px;}
+.equipment-page .shop-contact h2 {font-size:clamp(38px,4.5vw,64px);line-height:1.12;margin:0 0 22px;color:#dfd8c6;}
+.equipment-page .shop-contact p {max-width:49ch;margin:0 auto 30px;font-size:16px;line-height:1.65;color:#dce3e5;}
+.equipment-page .shop-contact .ui-button {background:#dfd8c6;border-color:#dfd8c6;color:#10212b;padding:14px 24px;gap:20px;box-shadow:none;}
+.equipment-page .shop-contact .ui-button:hover {background:#f1ecdf;color:#10212b;}
+@media(max-width:700px){
+ .equipment-page .shop-contact {margin:16px 20px 40px;padding:40px 24px;min-height:0;}
+ .equipment-page .shop-contact h2 {font-size:38px;}
+ .equipment-page .shop-contact p {font-size:15px;}
+ .shop-contact::before {background-size:auto 100%;opacity:.32;}
+}
+body.equipment-page .shop-contact>.shop-contact-copy {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:0;}
+body.equipment-page .shop-contact h2 {max-width:none;}
+body.equipment-page .shop-contact>.shop-contact-copy>p {margin:0 auto 30px;}
