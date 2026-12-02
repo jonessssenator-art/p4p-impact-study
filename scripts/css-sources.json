@@ -22,7 +22,9 @@
     "header-finish.css",
     "visitor-guide.css",
     "section-transitions.css",
-    "club-presence.css"
+    "club-presence.css",
+    "kinetic-direction.css",
+    "product-stage.css"
   ],
   "club": [
     "style.css",
@@ -73,7 +75,8 @@
     "header-finish.css",
     "visitor-guide.css",
     "section-transitions.css",
-    "club-presence.css"
+    "club-presence.css",
+    "kinetic-direction.css"
   ],
   "equipment": [
     "style.css",
