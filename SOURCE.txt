@@ -1,0 +1,4 @@
+POUND4PADEL independent motion concept.
+Authoring source: pound4padel-concept/site checkout, cinematic-lab/.
+This export does not replace the production website.
+See research.json for references and media provenance.
