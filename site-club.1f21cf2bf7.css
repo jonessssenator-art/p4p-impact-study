@@ -829,6 +829,18 @@ html[data-chrome=compact] body .header { max-width: none; }
 /* Scroll position follows the capsule perimeter; no autonomous animation. */
 body .header>.header-scroll-progress {position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:4;fill:none;}
 .header-scroll-progress path {fill:none;stroke:#e0ec87;stroke-width:2;stroke-linecap:butt;vector-effect:non-scaling-stroke;opacity:0;}
+/* Mobile header: independent centre axis and a compact booking control. */
+@media(max-width:650px){
+ html[data-chrome=compact] body .header{height:64px;padding:0 12px}
+ html[data-chrome=compact] body .header .brand{position:absolute;left:50%;right:auto;top:50%;width:126px;margin:0;transform:translate(-50%,-50%);display:block}
+ html[data-chrome=compact] body .header .brand img{width:100%;height:auto;margin:0}
+ html[data-chrome=compact] body .header .menu{left:8px;top:50%;width:44px;height:44px;margin:0;transform:translateY(-50%)}
+ html[data-chrome=compact] body .header .header-cta{position:absolute;right:12px;top:calc(50% - 18px);width:64px;height:36px;min-height:36px;max-width:64px;margin:0;padding:0 10px;transform:none;border-radius:18px;justify-content:center;font-size:0;gap:0}
+ html[data-chrome=compact] body .header .header-cta::after{content:'Бронь';font:600 11px/1 Manrope,sans-serif;letter-spacing:0}
+ html[data-chrome=compact] body .header .header-cta::before{content:'';position:absolute;inset:-4px 0}
+ html[data-chrome=compact] body .header #navigation.motion-nav{top:72px}
+}
+@media(max-width:350px){html[data-chrome=compact] body .header .brand{width:112px}html[data-chrome=compact] body .header .header-cta{right:10px;width:58px;max-width:58px}}
 
 /* visitor-guide.css */
 /* Practical visitor information within the approved visual language. */
