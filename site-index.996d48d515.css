@@ -921,6 +921,18 @@ html[data-chrome=compact] body .header { max-width: none; }
 /* Scroll position follows the capsule perimeter; no autonomous animation. */
 body .header>.header-scroll-progress {position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:4;fill:none;}
 .header-scroll-progress path {fill:none;stroke:#e0ec87;stroke-width:2;stroke-linecap:butt;vector-effect:non-scaling-stroke;opacity:0;}
+/* Mobile header: independent centre axis and a compact booking control. */
+@media(max-width:650px){
+ html[data-chrome=compact] body .header{height:64px;padding:0 12px}
+ html[data-chrome=compact] body .header .brand{position:absolute;left:50%;right:auto;top:50%;width:126px;margin:0;transform:translate(-50%,-50%);display:block}
+ html[data-chrome=compact] body .header .brand img{width:100%;height:auto;margin:0}
+ html[data-chrome=compact] body .header .menu{left:8px;top:50%;width:44px;height:44px;margin:0;transform:translateY(-50%)}
+ html[data-chrome=compact] body .header .header-cta{position:absolute;right:12px;top:calc(50% - 18px);width:64px;height:36px;min-height:36px;max-width:64px;margin:0;padding:0 10px;transform:none;border-radius:18px;justify-content:center;font-size:0;gap:0}
+ html[data-chrome=compact] body .header .header-cta::after{content:'Бронь';font:600 11px/1 Manrope,sans-serif;letter-spacing:0}
+ html[data-chrome=compact] body .header .header-cta::before{content:'';position:absolute;inset:-4px 0}
+ html[data-chrome=compact] body .header #navigation.motion-nav{top:72px}
+}
+@media(max-width:350px){html[data-chrome=compact] body .header .brand{width:112px}html[data-chrome=compact] body .header .header-cta{right:10px;width:58px;max-width:58px}}
 
 /* visitor-guide.css */
 /* Practical visitor information within the approved visual language. */
@@ -1268,3 +1280,42 @@ body main>section.product-stage{padding:0;margin:0;border-radius:0;border:0;max-
  .product-stage[data-stage-motion] .product-stage__scene{position:relative;min-height:700px;height:100svh;transform:none!important}
 }
 @media(max-width:760px){.product-stage__kit .product-stage__object{inset:18% -3% 20%}}
+
+/* game-choice.css */
+.game-choice{position:fixed;inset:0;margin:auto;padding:0;border:1px solid #dfd8c64d;border-radius:20px;width:min(960px,calc(100% - 48px));max-width:none;max-height:calc(100dvh - 48px);overflow:auto;background:#102638;color:#dfd8c6;box-shadow:0 28px 100px #0008}
+.game-choice[open]{display:grid;grid-template-columns:34% 1fr}
+.game-choice::backdrop{background:#06111acc;backdrop-filter:blur(8px)}
+.game-choice__visual{position:relative;overflow:hidden;min-height:650px;background:#173b50}
+.game-choice__visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% center}
+.game-choice__visual::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#06111add,transparent 65%)}
+.game-choice__visual p{position:absolute;z-index:1;left:26px;bottom:36px;font:500 48px/1.06 Oswald,sans-serif;color:#dfd8c6}
+.game-choice__content{position:relative;padding:68px 36px 32px;min-width:0}
+.game-choice__close{position:absolute;top:14px;right:22px;display:flex;align-items:center;gap:14px;min-height:44px;padding:0 8px;color:#dfd8c6;font-size:13px;background:none;border:0;cursor:pointer}
+.game-choice__close span{font-size:26px;line-height:1}
+.game-choice h2{font:500 clamp(30px,3.6vw,45px)/1.1 Oswald,sans-serif;letter-spacing:-.02em;margin:0 0 25px}
+.game-choice__tabs{display:flex;gap:4px;border-bottom:1px solid #dfd8c633;margin-bottom:28px}
+.game-choice__tabs button{min-height:46px;padding:10px 13px;border:0;border-bottom:2px solid transparent;color:#c9d2d7;font:500 13px/1.4 Manrope,sans-serif;background:none;cursor:pointer}
+.game-choice__tabs button[aria-selected=true]{color:#dfd8c6;border-bottom-color:#dfd8c6}
+.game-choice__panel[hidden]{display:none}
+.game-choice__panel h3{font:500 30px/1.15 Oswald,sans-serif;letter-spacing:-.015em;margin:0 0 16px}
+.game-choice__panel p,.game-choice dd{font:400 14px/1.65 Manrope,sans-serif;color:#c9d2d7;margin:0}
+.game-choice dl{margin:24px 0;display:grid;gap:17px}
+.game-choice dl div{padding-top:14px;border-top:1px solid #dfd8c626}
+.game-choice dt{font:600 14px/1.5 Manrope,sans-serif;margin-bottom:4px;color:#dfd8c6}
+.game-choice__primary{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:24px;padding:12px 18px;background:#dfd8c6;color:#102638;border-radius:5px;font:600 13px/1.5 Manrope,sans-serif;text-align:center}
+.game-choice__secondary{display:block;text-align:center;font:400 12px/1.6 Manrope,sans-serif;min-height:44px;margin-top:8px;padding:12px 0;text-decoration:underline;text-underline-offset:4px}
+.game-choice__party{border:0;margin:24px 0;padding:0;min-width:0}
+.game-choice__party legend{font:500 14px/1.5 Manrope,sans-serif;margin-bottom:12px;padding:0}
+.game-choice__party>div{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.game-choice__party label{position:relative;cursor:pointer}
+.game-choice__party input{position:absolute;opacity:0;width:1px;height:1px}
+.game-choice__party span{min-height:46px;display:grid;place-items:center;border:1px solid #dfd8c64d;border-radius:5px;font:500 12px/1.5 Manrope,sans-serif}
+.game-choice__party input:checked+span{background:#dfd8c6;color:#102638;border-color:#dfd8c6}
+.game-choice__party input:focus-visible+span{outline:2px solid #dfd8c6;outline-offset:4px}
+.game-choice__recommendation{padding:22px 0;border-top:1px solid #dfd8c633;border-bottom:1px solid #dfd8c633;min-height:168px}
+.game-choice__recommendation h4{font:600 17px/1.4 Manrope,sans-serif;margin:0 0 12px}
+.game-choice p.game-choice__note{font-size:12px;margin-top:18px}
+.game-choice__note a{white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.game-choice :is(button,a):focus-visible{outline:2px solid #dfd8c6;outline-offset:4px}
+@media(max-width:650px){.game-choice{width:calc(100% - 24px);max-height:calc(100dvh - 24px);border-radius:16px}.game-choice[open]{display:block}.game-choice__visual{display:none}.game-choice__content{padding:66px 22px 24px}.game-choice h2{font-size:32px;margin-bottom:20px}.game-choice__tabs{gap:0;margin-bottom:24px}.game-choice__tabs button{flex:1;padding:10px 6px;font-size:12px;white-space:nowrap}.game-choice__panel h3{font-size:29px}.game-choice__party>div{gap:6px}.game-choice__primary{padding-inline:12px}.game-choice__close{right:16px}}
+@media(max-width:350px){.game-choice__content{padding-inline:16px}.game-choice h2{font-size:29px}.game-choice__tabs button{font-size:11px}.game-choice__party span{font-size:11px}}

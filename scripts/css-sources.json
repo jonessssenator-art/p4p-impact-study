@@ -24,7 +24,8 @@
     "section-transitions.css",
     "club-presence.css",
     "kinetic-direction.css",
-    "product-stage.css"
+    "product-stage.css",
+    "game-choice.css"
   ],
   "club": [
     "style.css",
